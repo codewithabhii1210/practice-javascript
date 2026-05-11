@@ -489,3 +489,5 @@ for(let i = 0; i < arr.length; i++) {
 }
 
 console.log("Second Largest =", secondLargest);
+
+// 5 qustion done on the array and 5 qustion done on the function and 5 qustion done on the loop and 5 qustion done on the problem solving .
